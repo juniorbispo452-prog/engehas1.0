@@ -1,0 +1,8 @@
+{
+  "name": " Agente de Shorts V1.0",
+  "description": "Gerenciador e gerador automatizado de Shorts faceless para o canal Junior Nascimento",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
